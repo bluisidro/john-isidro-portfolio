@@ -16,8 +16,9 @@ export const profile = {
 
 export const about = {
   bio: [
-    "I'm a results-driven Senior Software Engineer and Engineering Team Lead with extensive experience designing, building, and scaling enterprise-grade web applications, distributed backend microservices, and robust cloud infrastructure. My expertise spans the full software development lifecycle, with a proven track record in modern JavaScript and TypeScript ecosystems including Node.js, NestJS, React, and Next.js.",
-    "I'm known for strong leadership in mentoring engineering teams, managing CI/CD pipelines, and collaborating closely with stakeholders to align sophisticated software solutions with strategic business goals. I hold a Bachelor of Science in Computer Science from Microcity College of Business and Technology.",
+    "I'm a results-driven **Senior Software Engineer and Engineering Team Lead** with extensive experience designing, building, and scaling enterprise-grade web applications, **distributed backend microservices**, and **robust cloud infrastructure**. My expertise spans the full software development lifecycle, with a proven track record in modern JavaScript and TypeScript ecosystems including **Node.js, NestJS, React, and Next.js**.",
+    "I'm known for strong leadership in **mentoring engineering teams**, managing **CI/CD pipelines**, and collaborating closely with stakeholders to align sophisticated software solutions with strategic business goals. I hold a Bachelor of Science in Computer Science from Microcity College of Business and Technology.",
+    "Day to day, I work with **AI-assisted development tooling** — including Claude Code, GitHub Copilot, Cursor, ChatGPT, and JetBrains AI Assistant — to accelerate design, code review, and delivery without compromising engineering rigor or auditability.",
   ],
 };
 
@@ -63,11 +64,15 @@ export const skills: { category: string; items: string[] }[] = [
   },
   {
     category: "Messaging & Event-Driven",
-    items: ["Kafka", "RabbitMQ", "Event-Driven Architectures"],
+    items: ["Kafka", "RabbitMQ", "Redis Pub/Sub", "Event-Driven Architectures"],
   },
   {
     category: "Security & Auth",
     items: ["OAuth2", "OpenID Connect", "JWT Authentication", "OWASP Security Testing"],
+  },
+  {
+    category: "Payments & Billing",
+    items: ["Stripe", "PayPal", "DragonPay", "Xendit", "GCash", "Maya"],
   },
   {
     category: "Tools & Testing",
@@ -159,39 +164,69 @@ export type Project = {
 
 export const projects: Project[] = [
   {
-    title: "Microservices Migration",
+    title: "TaskFlow Pro",
     description:
-      "Architected, structured, and deployed scalable microservices infrastructure for enterprise platforms, migrating legacy monolithic frameworks to decoupled, service-oriented environments.",
-    tags: ["NestJS", "Node.js", "Microservices"],
+      "Built a Trello/Asana-style task management platform for Lagility, with a standout live progress bar that gives managers real-time visibility into task status and an estimated completion time.",
+    tags: ["CodeIgniter", "Node.js", "Real-Time Tracking", "Bootstrap"],
   },
   {
-    title: "Database & Caching Optimization",
+    title: "Paper-to-Digital Records System",
     description:
-      "Tuned multi-tenant PostgreSQL/MySQL clusters and implemented high-efficiency Redis caching layers to optimize large-scale system performance and data management.",
-    tags: ["PostgreSQL", "MySQL", "Redis"],
+      "Delivered a records digitization system for a California government client, logging paper-based records into a structured database to replace manual, paper-driven processes.",
+    tags: ["CodeIgniter", "Node.js", "Data Migration", "Bootstrap"],
   },
   {
-    title: "Cloud Automation Pipelines",
+    title: "Franchise Application & Monitoring System",
     description:
-      "Spearheaded the integration of Terraform, Docker, and Kubernetes automation pipelines, orchestrating seamless containerized deployments across AWS infrastructure.",
-    tags: ["Terraform", "Docker", "Kubernetes", "AWS"],
+      "Built a franchise application and monitoring platform for Strategy Lions, using geolocation services to enforce exclusive franchise radius constraints, plus a scheduler for stock delivery and inventory tracking.",
+    tags: ["NestJS", "React", "Google Maps API", "Scheduling"],
   },
   {
-    title: "Real-Time Communication Layer",
+    title: "Warehouse Inventory Lookup System",
     description:
-      "Designed and maintained low-latency distributed communication tiers leveraging event-driven messaging networks like Kafka, RabbitMQ, and real-time WebSockets.",
-    tags: ["Kafka", "RabbitMQ", "Socket.IO"],
+      "Built an inventory system at Dunbrae Subic integrated with their existing call center application, giving agents real-time visibility into warehouse stock while handling customer inquiries.",
+    tags: ["Node.js", "React", "PostgreSQL", "Bootstrap"],
   },
   {
-    title: "Enterprise Security & Auth",
+    title: "Special Needs Children Support Website",
     description:
-      "Established robust authorization layers using OAuth2, OpenID Connect, and JWT standards, backed by systematic OWASP security compliance audits.",
-    tags: ["OAuth2", "OpenID Connect", "JWT", "OWASP"],
+      "Developed a website for a non-profit organization in Australia supporting children with special needs, built during my remote engagement with Strategy Lions.",
+    tags: ["Angular", "NestJS", "Bootstrap"],
   },
   {
-    title: "Enterprise API Ecosystem",
+    title: "Caller-Based Campaign Builder",
     description:
-      "Engineered flexible, high-volume API ecosystems using an advanced blend of RESTful interfaces and complex GraphQL data federation strategies.",
-    tags: ["REST", "GraphQL"],
+      "Built a platform at TAS Tradesoft that formulates marketing campaigns based on caller details, with Stripe powering the app's subscription billing and Bandwidth for purchasing and managing phone numbers.",
+    tags: ["Node.js", "Express", "Stripe", "Bandwidth"],
+  },
+  {
+    title: "Interconnect Back-Office Tool",
+    description:
+      "Built a back-office platform at MADLABS for managing network interconnects, integrating heavily with NetBox alongside AWS, GCP, and Azure for multi-cloud infrastructure visibility and management.",
+    tags: ["React", "NestJS", "NetBox", "AWS", "GCP", "Azure"],
+  },
+  {
+    title: "SiparTech",
+    description:
+      "Developed SiparTech at MADLABS, a network resource platform that connects to NetBox and Cisco NSO to create, manage, and maintain network resources.",
+    tags: ["Next.js", "NestJS", "Cisco NSO", "Docker", "Python"],
+  },
+  {
+    title: "Payment Gateway Integrations",
+    description:
+      "Integrated and reconciled multiple card and e-wallet payment gateways — handling webhook-driven settlement, idempotent transaction processing, and failure recovery across providers.",
+    tags: ["Stripe", "PayPal", "DragonPay", "Xendit", "GCash", "Maya"],
+  },
+  {
+    title: "Creator Commerce Platform",
+    description:
+      "A side project building an e-commerce platform for content creators to sell digital and physical products, with AWS-powered video streaming, S3 storage, and real-time chat messaging.",
+    tags: ["Next.js", "NestJS", "AWS", "Tailwind CSS", "Real-Time Chat", "Redis", "Docker", "Load Balancing"],
+  },
+  {
+    title: "One-Stop Online Payment Platform",
+    description:
+      "A side project with a banking team building a one-stop-shop for online payments, with a standout feature that automatically delivers the transaction receipt to the recipient instead of requiring the sender to save and forward it manually.",
+    tags: ["React", "NestJS", "GraphQL", "Docker"],
   },
 ];

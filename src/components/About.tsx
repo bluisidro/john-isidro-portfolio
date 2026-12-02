@@ -4,39 +4,39 @@ import { SectionHeading } from "./SectionHeading";
 import { Reveal } from "./Reveal";
 import { about, profile } from "@/data/portfolio";
 
+function renderEmphasis(text: string) {
+  return text.split(/\*\*(.+?)\*\*/g).map((part, i) =>
+    i % 2 === 1 ? (
+      <strong key={i} className="font-semibold text-accent">
+        {part}
+      </strong>
+    ) : (
+      part
+    ),
+  );
+}
+
 export function About() {
   return (
     <section id="about" className="scroll-mt-16 py-20 sm:py-24">
       <Container>
         <Reveal>
-          <div className="flex flex-col gap-8 sm:flex-row-reverse sm:items-start">
-            <div className="relative size-80 shrink-0 self-center opacity-95 sm:size-96 sm:self-start">
-              <div className="avatar-blob relative size-full overflow-hidden border border-white/15">
-                <Image
-                  src={profile.avatarUrl}
-                  alt={profile.name}
-                  width={384}
-                  height={384}
-                  className="size-full object-cover grayscale-[35%] contrast-110 brightness-90"
-                />
-                <div
-                  aria-hidden
-                  className="absolute inset-0"
-                  style={{
-                    background:
-                      "linear-gradient(to top, var(--background) 5%, transparent 75%)",
-                  }}
-                />
-              </div>
+          <SectionHeading eyebrow="About" title="A bit about me" index="01" />
+          <div className="overflow-hidden text-base leading-relaxed text-neutral-600">
+            <div className="relative mb-6 size-64 overflow-hidden rounded-[2rem] border border-neutral-200 sm:float-right sm:mb-4 sm:ml-8 sm:size-80">
+              <Image
+                src={profile.avatarUrl}
+                alt={profile.name}
+                width={384}
+                height={384}
+                className="size-full object-cover"
+              />
             </div>
-            <div className="min-w-0">
-              <SectionHeading eyebrow="About" title="A bit about me" />
-              <div className="space-y-4 text-base leading-relaxed text-neutral-400">
-                {about.bio.map((paragraph, i) => (
-                  <p key={i}>{paragraph}</p>
-                ))}
-              </div>
-            </div>
+            {about.bio.map((paragraph, i) => (
+              <p key={i} className="mb-4 last:mb-0">
+                {renderEmphasis(paragraph)}
+              </p>
+            ))}
           </div>
         </Reveal>
       </Container>
